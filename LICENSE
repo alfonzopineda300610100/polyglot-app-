@@ -19,3 +19,128 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+export default function PolyglotMaster() {
+const languages = [
+{ name: 'Español', level: 'Nivel 12', progress: '78%' },
+{ name: 'Inglés', level: 'Nivel 20', progress: '91%' },
+{ name: 'Alemán', level: 'Nivel 5', progress: '34%' },
+{ name: 'Italiano', level: 'Nivel 7', progress: '46%' },
+{ name: 'Ruso', level: 'Nivel 3', progress: '19%' },
+{ name: 'Japonés', level: 'Nivel 8', progress: '52%' },
+{ name: 'Francés', level: 'Nivel 6', progress: '41%' },
+{ name: 'Chino', level: 'Nivel 2', progress: '12%' },
+{ name: 'Coreano', level: 'Nivel 4', progress: '27%' }
+]
+
+
+return (
+
+
+
+
+
+
+
+🐺
+
+
+
+
+Fenrir
+
+
+
+El conocimiento convierte a los débiles en depredadores. Sigue avanzando.
+
+
+
+
+
+
+
+
+
+
+  <h1 className="text-6xl font-black mb-4">Polyglot Master</h1>
+
+  <p className="text-xl text-zinc-300 mb-10 max-w-3xl">
+    Plataforma avanzada de idiomas con sistema RPG, IA conversacional,
+    desafíos diarios y progresión estilo videojuego.
+  </p>
+
+  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    {languages.map((lang) => (
+      <div
+        key={lang.name}
+        className="bg-zinc-900 rounded-3xl p-6 border border-zinc-700 shadow-2xl hover:scale-105 transition-all"
+      >
+        <h2 className="text-3xl font-semibold mb-4">{lang.name}</h2>
+
+        <div className="flex gap-3 mb-4">
+          <div className="bg-black/50 rounded-xl px-3 py-1 text-sm border border-zinc-700">
+            {lang.level}
+          </div>
+
+          <div className="bg-black/50 rounded-xl px-3 py-1 text-sm border border-zinc-700">
+            {lang.progress}
+          </div>
+        </div>
+
+        <div className="w-full bg-zinc-800 rounded-full h-3 mb-5 overflow-hidden">
+          <div
+            className="bg-white h-full rounded-full"
+            style={{ width: lang.progress }}
+          />
+        </div>
+
+        <ul className="space-y-2 text-zinc-300">
+          <li>• Lecciones interactivas</li>
+          <li>• IA conversacional</li>
+          <li>• Flashcards inteligentes</li>
+          <li>• Pronunciación con audio</li>
+          <li>• Escritura y gramática</li>
+          <li>• Sistema de experiencia</li>
+          <li>• Retos diarios</li>
+          <li>• Exámenes de nivel</li>
+        </ul>
+
+        <button className="mt-6 bg-white text-black px-4 py-2 rounded-2xl font-bold hover:scale-105 transition-all w-full">
+          Entrenar
+        </button>
+      </div>
+    ))}
+  </div>
+
+  <div className="mt-16 bg-zinc-900 rounded-3xl p-8 border border-zinc-700">
+    <h2 className="text-4xl font-bold mb-8">Modo Entrenamiento Fenrir</h2>
+
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div className="bg-black/40 rounded-3xl p-6 border border-zinc-700">
+        <h3 className="text-2xl mb-3">⚔️ Misiones</h3>
+        <p className="text-zinc-300">
+          Completa desafíos diarios para desbloquear experiencia y nuevas habilidades.
+        </p>
+      </div>
+
+      <div className="bg-black/40 rounded-3xl p-6 border border-zinc-700">
+        <h3 className="text-2xl mb-3">🔥 Rachas</h3>
+        <p className="text-zinc-300">
+          Mantén tu racha diaria activa y evita que Fenrir pierda poder.
+        </p>
+      </div>
+
+      <div className="bg-black/40 rounded-3xl p-6 border border-zinc-700">
+        <h3 className="text-2xl mb-3">🏆 Rangos</h3>
+        <p className="text-zinc-300">
+          Sube desde Novato hasta Alpha Legend dominando nuevos idiomas.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+)
+}
+
